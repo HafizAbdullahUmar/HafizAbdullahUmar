@@ -17,3 +17,5 @@ Most of my professional work has been on proprietary commercial applications, so
 
 ### Connect
 - [LinkedIn](https://www.linkedin.com/in/abdullah-umar-0b6709244/)
+- Whatsapp: +92 313 4773444
+- Email: abdullahotrtks@gmail.com
